@@ -1,0 +1,154 @@
+{
+  "project_info": {
+    "project_number": "939457505896",
+    "project_id": "doc-flow-f1a08",
+    "storage_bucket": "doc-flow-f1a08.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939457505896:android:3a15e981addc564ac2e9dd",
+        "android_client_info": {
+          "package_name": "com.example.doc_flow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl6SFtXoIknRRmGjyw-xUXjeoBLXCWGFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "939457505896-8gabttvbnnv9a5kdn02h35uk9nj9ccd1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.docFlowFlutter"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939457505896:android:60ace21b16d98f4ac2e9dd",
+        "android_client_info": {
+          "package_name": "com.example.doc_flow_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl6SFtXoIknRRmGjyw-xUXjeoBLXCWGFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "939457505896-8gabttvbnnv9a5kdn02h35uk9nj9ccd1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.docFlowFlutter"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939457505896:android:40b3691b75f458a1c2e9dd",
+        "android_client_info": {
+          "package_name": "com.example.doc_flow_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl6SFtXoIknRRmGjyw-xUXjeoBLXCWGFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "939457505896-8gabttvbnnv9a5kdn02h35uk9nj9ccd1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.docFlowFlutter"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939457505896:android:fe4f4350fbb9482bc2e9dd",
+        "android_client_info": {
+          "package_name": "com.example.doctor_flow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDl6SFtXoIknRRmGjyw-xUXjeoBLXCWGFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "939457505896-34bfnum54be0oma3voqu8jkhbpdh5lt4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "939457505896-8gabttvbnnv9a5kdn02h35uk9nj9ccd1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.docFlowFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
